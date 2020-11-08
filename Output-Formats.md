@@ -1,0 +1,1 @@
+Currently, Little Test Creator only supports converting to Brightspace's test format. The generated CSV file can imported into Brightspace by going [here](https://distancelearning.elgin.edu/d2ltutorials/d2l_10_3_faculty_guides/en/importing-quiz-questions.html) and following the instructions listed under "Import quiz questions from a CSV file".
