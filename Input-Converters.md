@@ -28,3 +28,27 @@ The Kitty format was adopted from an instructors way of formatting tests using W
 ## Examples
 
 [Example Kitty Word Document](https://github.com/little-apps/LittleTestCreator/raw/master/LittleTestCreator.InputConverter.Kitty/Sample%20Kitty%20Test.docx)
+
+# OSConcepts Format
+
+This format was used for the format of the test bank for the Operating System Concepts (by Abraham Silberschatz) textbook. The OSConcepts converter reads questions from RTF files. An example of the question format is shown below and included in the example document.
+
+ > 1.  When does Halloween occur?  
+ > A)  July 1  
+ > B)  May 5  
+ > C)  October 31  
+ > D)  December 25  
+ >   
+ > Ans:  C  
+ > Section 1.1  
+ > Difficulty: Easy  
+
+## Supported Question Types
+
+ * Multiple choice
+ * True/false
+ * Written response
+
+## Examples
+
+[Example RTF Document](https://github.com/little-apps/LittleTestCreator/raw/master/LittleTestCreator.InputConverter.OSConcepts/Example%20Test%20Bank.rtf)
